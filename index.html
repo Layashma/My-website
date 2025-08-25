@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="index.css">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+     <style>
+       
+        .hamburger {
+            display: none;
+            font-size: 2rem;
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            z-index: 1001;
+        }
+        
+        @media (max-width: 768px) {
+            .nlist {
+                display: none;
+                flex-direction: column;
+                background: #fff;
+                position: absolute;
+                top: 50px;
+                bottom: auto;
+                right: 0;
+                width: 200px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                z-index: 1000;
+            }
+             
+            .nlist.show {
+                display: flex;
+                gap:30px;
+            }
+            .hamburger {
+                display: block;
+                 
+            }
+            .ndivh{
+                height:40px;
+                justify-content: center;
+                align-items: center;
+            }
+            
+        }
+         @media (max-width: 600px){
+            .project-content{
+                margin:10px;
+            }
+            .p-d1{
+                margin:10px,0px;
+                width:300px;
+            }
+            .ndivh{
+                height:60px;
+                justify-content: center;
+                padding-top:25px;
+                align-items: center;
+            }
+           
+
+         }
+        </style>
+
+    </head>
+    <body>
+        <nav>
+             
+                <h1 class="ndivh">Layashma Veeramalla</h1>
+                <ul class="nlist" id="navLinks">
+                    <li class="nli"><a href="#home">Home</a></li>
+                    <li class="nli"><a href="#about">About</a></li>
+                    <li class="nli"><a href="#projects">Projects</a></li>
+                    <li class="nli"><a href="#skills">Skills</a></li>
+                    <li class="nli"><a href="#education">Education</a></li>
+                    <li class="nli"><a href="#contact">Contact</a></li>
+                    <li class="nli"><button><a href="1seresume.pdf" target="_blank" style="color:white;font-size:20px">Resume</a></button></li>
+                </ul>
+               <div class="hamburger" id="hamburger">&#9776;</div>
+             
+        </nav>
+         
+        <section id="home">
+            <div class="homed">
+                <div class="home-content">
+                    <h1 class="homeh">Hello,</h1>
+                    <h1 class="homeh">I'm Layashma</h1>
+                    <h1 class="homeh">And I'm a</h1>
+                    <h2><span id="typed-role"></span></h2>
+
+                    <!-- Typed.js Library -->
+                    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+                    <!-- Typed Animation Script -->
+                    <script>
+                        var typed = new Typed("#typed-role", {
+                        strings: ["Software Developer", "Web Developer"],
+                        typeSpeed: 60,
+                        backSpeed: 40,
+                        backDelay: 1500,
+                        loop: true
+                        });
+                    </script>
+
+                    <p class="homep">I am a passionate coder and technology enthusiast with a strong love for coding and problem-solving.
+                    A continuous learner at heart, I love exploring new technologies and sharpening my skills every day.
+                    With a strong work ethic and dedication, I bring creativity, enthusiasm, and persistence to everything I do.
+                    My enthusiasm and dedication make me a valuable contributor to any team or project.
+                    As a developer, I'm always ready to contribute to meaningful solutions and grow through real-world challenges.
+                    </p>
+                </div>
+                <div class="a2">
+                    <img src="passportsizephoto.jpg" alt="Profile Picture" class="pic">
+                </div>
+            </div>
+            
+             
+        </section>
+
+        <section id="about">
+            <div class="about-content">
+                <h2 class="abth">About Me</h2>
+                <p class="abtp">
+                    I completed my B.Tech in computer science & Engineering from SRM University.
+                    I am a passionate software developer and also interested in web development. 
+                    I am a person who works hard and thrives for knowledge with a continuous learning mindset.
+                    I love turning ideas into real-world solutions through clean and efficient code.
+                    Whether it's developing user-friendly web applications or solving 
+                    complex problems with data structures and algorithms, I find joy in every step of the process.
+                    I bring both versatility and depth to my work.I have hands-on experience in full-stack 
+                    web development using technologies like HTML, CSS, JavaScript, ReactJS, NodeJS, and ExpressJS, 
+                    and I am well-versed in Java, Python, C and MySQL. I have a strong foundation in computer fundamentals
+                    like OOPS, DBMS, and Networking. I'm also exploring in areas like AI/ML and how technology 
+                    can improve everyday life.Driven by curiosity and continuous learning, I thrive in 
+                    collaborative environments and I am always eager to take on new challenges.
+                    I'm currently seeking opportunities where I can grow as a developer and contribute 
+                    meaningfully to innovative projects.
+
+
+
+                </p>
+                <div class="abtd">
+                    <h1 class="abtdh">Software Development</h1>
+                    <h1 class="abtdh">Web Development</h1>
+                </div>
+                 
+                 <a href="https://leetcode.com/u/Layashma/" target="_blank" class="abtb">
+                 View Leetcode</a>
+                     
+            </div>
+        </section>
+
+
+        <section id="projects"> 
+        <div class="project-section">
+               <h1 class="project-head">Projects</h1>
+               <div class="project-content">
+ 
+               <div class="p-d1">
+                <div class="p-d2">
+                    <h1>E-Commerce website</h1></div>
+                    <p class="proj-para">A fully functional e-commerce web application using MERN stack, 
+                    enabling users to browse products,add items to the cart, Make Orders, 
+                    and allowing administrators to manage products.
+                    </p>
+                    <div class="proj-skills">
+                        <button>HTML</button>
+                        <button>CSS</button>
+                        <button>Javascript</button>
+                        <button>React js</button>
+                        <button>Express js</button>
+                        <button>Node js</button>
+                        <button>Mongodb</button>
+                    </div>
+                    <a href="https://github.com/Layashma/E-commerce" target="_blank" class="proj-btn">
+                    Know more</a>
+                    
+               </div>
+
+               <div class="p-d1">
+                <div class="p-d2">
+                    <h1>Movie Recommendation System Using Machine Learning</h1></div>
+                    <p class="proj-para">Movie Recommendation System using Streamlit that suggests movies based on 
+                    user-selected titles.Implemented a similarity matrix based on movie features 
+                    like genres,cast, and crew to generate recommendations.
+                    </p>
+                    <div class="proj-skills">
+                        <button>HTML</button>
+                        <button>CSS</button>
+                        <button>Python</button>
+                        <button>Machine Learning</button>
+                        
+                    </div>
+                    <a href="https://github.com/Layashma?tab=repositories" target="_blank" class="proj-btn">
+                    Know more</a>
+               </div>
+ 
+               <div class="p-d1"> 
+                <div class="p-d2">
+                    <h1>Youtube Data Analysis</h1></div>
+                    <p class="proj-para">Built a Python Project to Scrape YouTube data using YouTube Data API. 
+                    Using YouTube API,extracted the data and analyzed this data. I built a 
+                    visualization of mostly viewed videos,subscribers count of each channel etc
+                    from this data using the Python libraries.
+                    </p>
+                    <div class="proj-skills">
+                        <button>Python</button>
+                        <button>API</button>
+                        <button>Visualization</button>                       
+                        <button>Data Science</button>
+                    </div>
+                    <a href="https://github.com/Layashma/Analyze-and-Visualize-YouTube-data" target="_blank" class="proj-btn">
+                    Know more</a>
+               </div>
+
+               <div class="p-d1">
+                <div class="p-d2">
+                    <h1>GUI Calculator</h1></div>
+                    <p class="proj-para">Implemented a user-friendly graphical calculator using Java Swing
+                    </p>
+                    <div class="proj-skills">
+                        <button>Java</button>
+                        <button>Java Swing</button>
+                    </div>
+                    <a href="https://github.com/Layashma/calculator" target="_blank" class="proj-btn">
+                    Know more</a>
+               </div>
+
+               <div class="p-d1"> 
+                <div class="p-d2">
+                    <h1>Tic-Tac-Toe Game using React</h1></div>
+                    <p class="proj-para">Built Tic-Tac-Toe Game using React.</p>
+                    <div class="proj-skills">
+                        <button>HTML</button>
+                        <button>CSS</button>
+                        <button>Javascript</button>
+                        <button>React js</button>
+                    </div>
+                    <a href="https://github.com/Layashma/Tic-Tac-Toe-Game" target="_blank" class="proj-btn">
+                    Know more</a>
+               </div>
+               
+               </div>
+        </div>
+        </section>
+
+
+
+
+
+        <section id="skills"> 
+            <div class="skills-content">
+                <h1 class="sh">Skills</h1>
+                <div class="skills-section">
+
+                        <div class="skillbox">
+                        <div class="sh-row">
+                            <i class="fa-solid fa-code"></i>
+                            <h1 class="shead">Programming Languages</h1>
+                        </div>
+                        <ul class="sklist">
+                            <button>
+                            <li>
+                                <i class="fa-brands fa-java" style="color:#f89820; margin-right:6px;"></i>
+                                java
+                            </li>
+                            </button>
+                            <button> 
+                            <li>
+                                <i class="fa-brands fa-python" style="color:#3776AB; margin-right:6px;"></i>
+                                Python
+                            </li>
+                        </button>
+                        <button> 
+                            <li>
+                                <i class="fa-solid fa-c" style="color:#00599C; margin-right:6px;"></i>
+                                c
+                            </li>
+                        </button>
+                        <button>
+                            <li>
+                                <i class="fa-solid fa-c" style="color:#00599C; margin-right:2px;"></i><span style="font-weight:bold; margin-right:2px;">++</span>
+                                c++
+                            </li>
+                           </button>
+                           <button>
+                            <li>
+                                <i class="fa-brands fa-js" style="color:#F7DF1E; margin-right:6px;"></i>
+                                JavaScript
+                            </li>
+                           </button>
+                           
+                        </ul>
+                        </div>
+
+                        <div class="skillbox">
+                        <div class="sh-row">
+                        <i class="fa-solid fa-globe"></i>
+                        <h1 class="shead">Web Technologies</h1>
+                        </div>
+                        <ul class="sklist">
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-html5" style="color:#e34c26; margin-right:6px;"></i>
+                                    HTML
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-css3-alt" style="color:#1572B6; margin-right:6px;"></i>
+                                    CSS
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-react" style="color:#61DAFB; margin-right:6px;"></i>
+                                    React JS
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-node-js" style="color:#68A063; margin-right:6px;"></i>
+                                    Node JS
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-server" style="color:#822020; margin-right:6px;"></i>
+                                    Express JS
+                                </li>
+                            </button>
+                          
+                        </ul>
+                        </div>
+                         
+                        <div class="skillbox">
+                        <div class="sh-row">
+                        <i class="fa-solid fa-database"></i>
+                        <h1 class="shead">Database</h1>
+                        </div>
+                        <ul class="sklist">
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-database" style="color:#4479A1; margin-right:6px;"></i>
+                                    MySQL
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-leaf" style="color:#47A248; margin-right:6px;"></i>
+                                    MongoDB
+                                </li>
+                            </button>
+                           
+                        </ul>
+                        </div>
+
+                      <div class="skillbox">
+                        <div class="sh-row">
+                            <i class="fa-solid fa-brain"></i>
+                            <h1 class="shead">Technologies</h1>
+                        </div>
+                        <ul class="sklist">
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-robot" style="color:#4B8BBE; margin-right:6px;"></i>
+                                    Machine Learning
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-brain" style="color:#FF6F00; margin-right:6px;"></i>
+                                    TensorFlow
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-solid fa-chart-line" style="color:#0C5DA5; margin-right:6px;"></i>
+                                    scikit-learn
+                                </li>
+                            </button>
+                                                    
+                        </ul>
+                    </div>
+
+                    <div class="skillbox">
+                        <div class="sh-row">                
+                        <i class="fa-solid fa-tools"></i>
+                        <h1 class="shead">Tools and Technologies</h1>
+                        </div>
+                        <ul class="sklist">
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-git-alt" style="color:#F05032; margin-right:6px;"></i>
+                                    Git
+                                </li>
+                            </button>
+                            <button>
+                                <li>
+                                    <i class="fa-brands fa-github" style="color:#cdba41; margin-right:6px;"></i>
+                                    GitHub
+                                </li>
+                            </button>
+                        </ul>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        
+        <section id="education"> 
+            <div class="edu-section">
+               <h1 class="edu-head">Education</h1>
+                <div class="edu-content">
+                    <div class="edu-box">
+                        <h1 class="ehead">Bachelor of Technology <span style="color:black"><i class="fa-solid fa-graduation-cap"></i></span></h1>
+                        <p>SRM University, Andhra Pradesh</p>
+                        <p>Computer Science & Engineering</p>
+                        <p>Specialization in AIML</p>
+                        <p>2021 - 2025</p>
+                        <p style="color:green">CGPA:<span style="font-weight: bold;">8.7</span></p>
+
+                    </div> 
+
+                    <div class="edu-box">
+                        <h1 class="ehead">Intermediate</h1>
+                        <p>Sasi Velivennu</p>
+                        <p>2019 - 2021</p>
+                        <p style="color:green">Percentage:<span style="font-weight: bold;">97.7%</span></p>
+                    </div>
+
+                    <div class="edu-box">
+                        <h1 class="ehead">SSC</h1>
+                        <p>Sasi E/M High School</p>
+                        <p>2018-2019</p>
+                        <p style="color:green">GPA:<span style="font-weight: bold;">10/10</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact"> 
+            <div class="contact-section">
+                 
+                <div class="social">
+                    <a href="mailto:layashmaveeramalla@gmail.com">
+                        <span><i class="fa-solid fa-envelope" ></i>layashmaveeramalla@gmail.com</span>
+                    </a>
+                    <div class="sociald">
+                    <a href="https://www.linkedin.com/in/layashma-veeramalla/" target="_blank">
+                        <i class="fa-brands fa-linkedin" style="color: #2563EB;" ></i> 
+                    </a>
+                    <a href="https://github.com/Layashma" target="_blank">
+                        <i class="fa-brands fa-github" ></i> 
+                    </a>
+                    </div>
+                </div>
+
+                <form action="https://api.web3forms.com/submit" method="POST" class="cnt-form">
+                    <div class="cnt-head">
+                    <h1>Contact Me</h1>
+                    <hr>
+                    </div>
+                    <input type="hidden" name="access_key" value="af5516eb-756c-4004-85a2-768359a5bc67">
+                    <input type="text" name="name" placeholder="Your Name" required class="cnt-input">
+                    <input type="email" name="email" placeholder="Your Email" required class="cnt-input">
+                    <textarea name="message" placeholder="Your Message" required class="cnt-input"></textarea>
+                    <button type="submit">Send</button>
+                </form>
+   
+            </div>
+        </section>
+ 
+        <footer>
+            <div class="footer-content">
+            <p class="footer-p">© 2025 Layashma Veeramalla. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/layashma-veeramalla/">LinkedIn</a>
+                <a href="https://github.com/layashma">GitHub</a>
+                <a href="https://leetcode.com/u/Layashma/">LeetCode</a>
+                <a href="https://twitter.com/layashma">Twitter</a>
+                
+            </div>
+            </div>
+        </footer>
+
+        
+        
+<script>
+
+ const hamburger = document.getElementById('hamburger');
+    document.getElementById('hamburger').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('show');
+});
+window.addEventListener('click', function(e) {
+    const navLinks = document.getElementById('navLinks');
+    const hamburger = document.getElementById('hamburger');
+    if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
+        navLinks.classList.remove('show');
+    }
+});
+</script>
+
+
+    </body>
+</html>
